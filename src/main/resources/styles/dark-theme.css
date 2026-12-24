@@ -1,0 +1,172 @@
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #0B1120;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #111827;
+    -fx-border-color: transparent #263244 transparent transparent;
+    -fx-border-width: 0 1px 0 0;
+}
+
+.logo {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 35px 0;
+}
+
+.section-label {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 10px 5px;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 14px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 13px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.nav-button:hover {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: white;
+}
+
+.nav-active {
+    -fx-background-color: #1D3B35;
+    -fx-text-fill: #34D399;
+}
+
+/* Main dashboard */
+.main-content {
+    -fx-background-color: #0B1120;
+}
+
+.page-title {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.subtitle {
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 13px;
+}
+
+/* Dashboard cards */
+.card {
+    -fx-background-color: #151F30;
+    -fx-background-radius: 12px;
+    -fx-border-color: #263449;
+    -fx-border-radius: 12px;
+}
+
+.card-label {
+    -fx-text-fill: #94A3B8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.card-value {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.card-description {
+    -fx-text-fill: #34D399;
+    -fx-font-size: 12px;
+}
+
+.card-title {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+
+/* Transaction form */
+
+.form-field {
+    -fx-background-color: #0B1120;
+    -fx-text-fill: #F8FAFC;
+    -fx-prompt-text-fill: #64748B;
+    -fx-border-color: #263449;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+    -fx-font-size: 14px;
+}
+
+.form-field:focused {
+    -fx-border-color: #34D399;
+}
+
+.form-radio {
+    -fx-text-fill: #F8FAFC;
+    -fx-font-size: 14px;
+}
+
+.add-button {
+    -fx-background-color: #059669;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8px;
+    -fx-padding: 13px 22px;
+    -fx-cursor: hand;
+}
+
+.add-button:hover {
+    -fx-background-color: #047857;
+}
+.finance-table {
+    -fx-background-color: #151F30;
+    -fx-background-radius: 8px;
+    -fx-border-color: transparent;
+}
+
+.finance-table .column-header-background {
+    -fx-background-color: #1E293B;
+}
+
+.finance-table .column-header {
+    -fx-background-color: transparent;
+    -fx-size: 45px;
+}
+
+.finance-table .column-header .label {
+    -fx-text-fill: #94A3B8;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.finance-table .table-cell {
+    -fx-text-fill: #F8FAFC;
+    -fx-border-color: transparent transparent #263449 transparent;
+    -fx-padding: 14px;
+}
+
+.finance-table .table-row-cell {
+    -fx-background-color: #151F30;
+    -fx-cell-size: 45px;
+}
+
+.finance-table .table-row-cell:odd {
+    -fx-background-color: #192436;
+}
+
+.finance-table .table-row-cell:selected {
+    -fx-background-color: #1D3B35;
+}
+
+.finance-table .placeholder .label {
+    -fx-text-fill: #94A3B8;
+}
